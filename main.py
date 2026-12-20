@@ -28,7 +28,7 @@ ml = {}
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Load the model at startup
-    ml["model"] = joblib.load("model.joblib")
+    ml["model"] = joblib.load("model_4601.joblib")
     yield
     # Cleanup code can go here if needed
     ml.clear()
